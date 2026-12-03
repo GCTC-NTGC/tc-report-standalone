@@ -10,12 +10,12 @@ hero:
       style: white
       label: Start Reading
       title: Scroll down to the Table of Contents.
-      route: "/en/talent-cloud/report/#jumpin"
+      route: "/en/talent-cloud/report/index.html#jumpin"
     - type: link
       style: white
       label: About Talent Cloud
       title: Learn more about the project and next steps.
-      route: /en/talent-cloud/
+      route: /en/talent-cloud/index.html
     - type: link
       style: white
       label: Download the Report

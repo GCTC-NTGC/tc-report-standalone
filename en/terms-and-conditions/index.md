@@ -3,14 +3,14 @@ title: Terms and conditions
 layout: content
 lang: en
 lang-ref: tos
-heading-image: "https://images.unsplash.com/photo-1565965018723-4f6aac0bef47?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=1926&q=80"
+heading-image: ui-terms-heading.jpg
 sidebar: "true"
 pageContent:
   - type: title
     id: s1
     title: Using files located on non-Government of Canada servers
   - type: copy
-    copy: 'To improve the functionality of Government of Canada websites, certain files (such as open source libraries, images and scripts) may be delivered automatically to your browser via a trusted third-party server or content delivery network. The delivery of these files is intended to provide a seamless user experience by speeding response times and avoiding the need for each visitor to download these files. Where applicable, specific privacy statements covering these files are included in our <a href="/en/privacy-notice" target="_blank" rel="noreferrer" title="View our privacy notice.">Privacy Notice</a>.'
+    copy: 'To improve the functionality of Government of Canada websites, certain files (such as open source libraries, images and scripts) may be delivered automatically to your browser via a trusted third-party server or content delivery network. The delivery of these files is intended to provide a seamless user experience by speeding response times and avoiding the need for each visitor to download these files. Where applicable, specific privacy statements covering these files are included in our <a href="../privacy-notice/index.html" title="View our privacy notice.">Privacy Notice</a>.'
   - type: title
     id: s2
     title: Providing content in Canada’s official languages

@@ -1,5 +1,6 @@
 ---
-title: GC Digital Talent
+title: Talent Cloud
 layout: lang-switch
+pageKey: switch
 lang: en
 ---

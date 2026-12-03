@@ -3,7 +3,7 @@ title: Énoncé de confidentialité
 layout: content
 lang: fr
 lang-ref: privacy
-heading-image: "https://images.unsplash.com/photo-1505790079873-572928726373?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=1074&q=80"
+heading-image: ui-privacy-heading.jpg
 sidebar: "false"
 pageContent:
   - type: copy

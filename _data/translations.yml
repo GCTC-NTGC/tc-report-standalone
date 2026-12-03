@@ -1,16 +1,16 @@
 site-title:
-  en: GC Digital Talent
-  fr: Talents numériques du GC
+  en: Talent Cloud
+  fr: Nuage de talents
 skipLink:
   en: Skip to Main Content
   fr: Passer au contenu principal
 navigation:
   en:
-    - label: "&lt; Return to GC Digital Talent"
-      route: /en/
+    - label: "&lt; Return to Talent Cloud"
+      route: /en/talent-cloud/index.html
   fr:
-    - label: "&lt; Retour à Talents numériques du GC"
-      route: /fr/
+    - label: "&lt; Retour à Nuage de talents"
+      route: /fr/talent-cloud/index.html
 breadcrumbs:
   home:
     title:
@@ -210,12 +210,10 @@ processLabel:
   fr: "Interventions liées au processus :"
 footer:
   en:
-    - route: support
-      label: Contact Us
-    - route: terms-and-conditions
+    - route: terms-and-conditions/index.html
       title: View our terms and conditions.
       label: Terms & Conditions
-    - route: privacy-notice
+    - route: privacy-notice/index.html
       title: View our privacy policy.
       label: Privacy Policy
     - route: https://www.canada.ca/en.html
@@ -223,12 +221,10 @@ footer:
       title: Visit Canada.ca.
       label: Canada.ca
   fr:
-    - route: support
-      label: Contactez-nous
-    - route: terms-and-conditions
+    - route: terms-and-conditions/index.html
       title: Voir nos avis.
       label: Avis
-    - route: privacy-notice
+    - route: privacy-notice/index.html
       title: Voir notre politique de confidentialité.
       label: Confidentialité
     - route: https://www.canada.ca/fr.html

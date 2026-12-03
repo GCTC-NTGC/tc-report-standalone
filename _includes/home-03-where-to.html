@@ -12,7 +12,7 @@
         data-h2-radius="b(s)"
         data-h2-shadow="b(s)"
       >
-        <img src="{{ '/img/ui-leaf.svg' | prepend: site.asset_url }}" alt="A textural icon of a red maple leaf.">
+        <img src="{{ '/img/ui-leaf.svg' | prepend: assets_url }}" alt="A textural icon of a red maple leaf.">
         <div
           data-h2-display="b(flex)"
           data-h2-text-align="b(center) m(left)"
@@ -27,7 +27,7 @@
         {% endfor %}
         <div data-h2-text-align="b(center) m(right)">
           <a
-            href="{{ site.baseurl }}/{{ page.lang }}/talent-cloud/report/"
+            href="{{ root_url }}/{{ page.lang }}/talent-cloud/report/index.html"
             title="{{ page.section4.links.report.label }}"
             data-h2-display="b(block) m(inline-block)"
             data-h2-font-color="b(white) b:h(hover) b:f(hover)"
@@ -37,28 +37,6 @@
             data-h2-radius="b(s)"
             data-h2-padding="b(top-bottom, xs) b(right-left, s)"
             style="transition: all .2s ease;">{{ page.section4.links.report.label }}</a>
-          <a
-            href="{{ site.gcdt_baseurl }}/{{page.lang}}"
-            title="{{ page.section4.links.talent.label }}"
-            data-h2-display="b(block) m(inline-block)"
-            data-h2-font-color="b(white) b:h(hover) b:f(hover)"
-            data-h2-border="b(purple, all, solid, s) b:h(hover, all, solid, s) b:f(hover, all, solid, s)"
-            data-h2-bg-color="b(purple) b:h([light]hover) b:f([light]hover)"
-            data-h2-margin="b(top, xxs)"
-            data-h2-radius="b(s)"
-            data-h2-padding="b(top-bottom, xs) b(right-left, s)"
-            style="transition: all .2s ease;">{{ page.section4.links.talent.label }}</a>
-          <a
-            href="{{ site.gcdt_baseurl }}/{{page.lang}}/indigenous-it-apprentice"
-            title="{{ page.section4.links.itp.label }}"
-            data-h2-display="b(block) m(inline-block)"
-            data-h2-font-color="b(white) b:h(hover) b:f(hover)"
-            data-h2-border="b(purple, all, solid, s) b:h(hover, all, solid, s) b:f(hover, all, solid, s)"
-            data-h2-bg-color="b(purple) b:h([light]hover) b:f([light]hover)"
-            data-h2-margin="b(top, xxs)"
-            data-h2-radius="b(s)"
-            data-h2-padding="b(top-bottom, xs) b(right-left, s)"
-            style="transition: all .2s ease;">{{ page.section4.links.itp.label }}</a>
         </div>
       </div>
     </div>

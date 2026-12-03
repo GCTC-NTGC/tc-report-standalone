@@ -10,12 +10,12 @@ hero:
       style: white
       label: Commencer à lire
       title: Faites défiler la page jusqu'à la table des matières.
-      route: "/fr/talent-cloud/report/#jumpin"
+      route: "/fr/talent-cloud/report/index.html#jumpin"
     - type: link
       style: white
       label: À propos de Nuage de talents
       title: En savoir plus sur le projet et les prochaines étapes.
-      route: /fr/talent-cloud/
+      route: /fr/talent-cloud/index.html
     - type: link
       style: white
       label: Télécharger le rapport

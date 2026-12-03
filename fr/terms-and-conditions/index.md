@@ -3,14 +3,14 @@ title: Avis
 layout: content
 lang: fr
 lang-ref: tos
-heading-image: "https://images.unsplash.com/photo-1565965018723-4f6aac0bef47?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=1926&q=80"
+heading-image: ui-terms-heading.jpg
 sidebar: "true"
 pageContent:
   - type: title
     id: s1
     title: Emploi de fichiers situés sur des serveurs autres que ceux du gouvernement du Canada
   - type: copy
-    copy: 'Afin d’améliorer la fonctionnalité des sites Web du gouvernement du Canada, certains fichiers (tels que les bibliothèques à code source ouvert, les images et les scripts) peuvent être téléchargés automatiquement vers votre navigateur à l’aide d’un serveur tiers ou d’un réseau de diffusion de contenu de confiance. La diffusion de ces fichiers vise à offrir une expérience utilisateur transparente en diminuant les temps de réponse et en évitant le téléchargement de ces fichiers par chaque visiteur. Le cas échéant, les énoncés de protection des renseignements personnels traitant spécifiquement de ces fichiers se trouvent dans notre <a href="/fr/privacy-notice" target="_blank" rel="noreferrer" title="Visitez l’avis de confidentialité.">Avis de confidentialité</a>.'
+    copy: 'Afin d’améliorer la fonctionnalité des sites Web du gouvernement du Canada, certains fichiers (tels que les bibliothèques à code source ouvert, les images et les scripts) peuvent être téléchargés automatiquement vers votre navigateur à l’aide d’un serveur tiers ou d’un réseau de diffusion de contenu de confiance. La diffusion de ces fichiers vise à offrir une expérience utilisateur transparente en diminuant les temps de réponse et en évitant le téléchargement de ces fichiers par chaque visiteur. Le cas échéant, les énoncés de protection des renseignements personnels traitant spécifiquement de ces fichiers se trouvent dans notre <a href="../privacy-notice/index.html" title="Visitez l’avis de confidentialité.">Avis de confidentialité</a>.'
   - type: title
     id: s2
     title: Présentation d’un contenu dans les deux langues officielles du Canada
