@@ -47,6 +47,8 @@ exclude:
   - hydrogen.config.json
   - hydrogen.config-tc.json
   - scripts/
+  # Full-report PDFs are hosted separately on Open Gov, not in the zip.
+  - talent-cloud-report-*.pdf
   - assets/css/hydrogen/
   - en/communities/indigenous-talent
   - fr/communities/indigenous-talent

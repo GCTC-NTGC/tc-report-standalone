@@ -22,6 +22,10 @@ To rebuild on change while editing: `docker run --rm --volume="${PWD}:/srv/jekyl
 
 Unzip `dist/tc-report.zip` and open `index.html` (the language picker) in a browser.
 
+## Full-report PDFs
+
+`talent-cloud-report-en.pdf` and `talent-cloud-report-fr.pdf` at the repo root are the full report as PDFs. They are hosted separately on the Open Government portal, and are excluded from the build so they don't double the size of the zip.
+
 ## `_site` branch
 
 A branch `_site` can be created which contains only the content of the `/_site` folder, with the command `git subtree split --prefix _site -b _site`
