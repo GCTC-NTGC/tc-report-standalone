@@ -1,3 +1,22 @@
+/* Open Sans, self-hosted so the report renders correctly offline (file://).
+   Variable-weight fonts covering the 300-800 range previously loaded from Google Fonts.
+   Licence: assets/fonts/OFL.txt */
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300 800;
+  src: url("../fonts/open-sans-latin-wght-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Open Sans";
+  font-style: italic;
+  font-display: swap;
+  font-weight: 300 800;
+  src: url("../fonts/open-sans-latin-wght-italic.woff2") format("woff2");
+}
+
 h1,
 h2,
 h3,
@@ -130,13 +149,6 @@ p {
 .bg-image-wolves {
   background: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url("../img/ui-wolves.jpg");
-  background-position: center;
-  background-size: cover;
-}
-
-.bg-image-tp {
-  background: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-    url("../img/ui-tp.jpg");
   background-position: center;
   background-size: cover;
 }
