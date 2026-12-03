@@ -208,45 +208,6 @@ articleContinueAlt:
 processLabel:
   en: "Process Interventions:"
   fr: "Interventions liées au processus :"
-footer:
-  en:
-    - route: terms-and-conditions/index.html
-      title: View our terms and conditions.
-      label: Terms & Conditions
-    - route: privacy-notice/index.html
-      title: View our privacy policy.
-      label: Privacy Policy
-    - route: https://www.canada.ca/en.html
-      type: absolute
-      title: Visit Canada.ca.
-      label: Canada.ca
-  fr:
-    - route: terms-and-conditions/index.html
-      title: Voir nos avis.
-      label: Avis
-    - route: privacy-notice/index.html
-      title: Voir notre politique de confidentialité.
-      label: Confidentialité
-    - route: https://www.canada.ca/fr.html
-      type: absolute
-      title: Visiter Canada.ca.
-      label: Canada.ca
 coming:
   en: Coming soon!
   fr: Bientôt disponible !
-footerLogo:
-  en:
-    route: https://www.canada.ca/en.html
-    title: Visit Canada.ca.
-    alt: Canada's Logo.
-  fr:
-    route: https://www.canada.ca/fr.html
-    title: Visiter Canada.ca.
-    alt: Symbole du gouvernement du Canada.
-footerDate:
-  en:
-    dateLabel: Date Modified
-    date: July 07, 2021
-  fr:
-    dateLabel: Date de modification
-    date: July 07, 2021
