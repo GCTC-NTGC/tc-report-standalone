@@ -22,7 +22,7 @@ section2:
     type: link
     label: Lisez-le ici
     title: Lisez le rapport sur les résultats de Nuage de talents ou téléchargez-le sous forme de fichier.
-    route: /fr/talent-cloud/report/
+    route: /fr/talent-cloud/report/index.html
 section3:
   title: A propos de l'expérience
   subtitle: L'expérience Nuage de talents a exploré les concepts de l'ère numérique pour moderniser l'approche du gouvernement en matière de talents et de recrutement. Il s'agissait d'une initiative financée par des partenaires, mise sur pied par une équipe multidisciplinaire et hébergée par le secteur du changement numérique du Bureau du directeur général de l'information. L'initiative était axée sur la création d'opportunités basées sur des projets (emplois à durée déterminée uniquement), principalement (mais pas exclusivement) pour les domaines de travail numériques.
@@ -65,11 +65,5 @@ section4:
   links:
     report:
       label: Lisez le rapport
-      title:
-    talent:
-      label: Visiter les talents numériques du GC
-      title:
-    itp:
-      label: Visitez le programme des talents indigènes
       title:
 ---

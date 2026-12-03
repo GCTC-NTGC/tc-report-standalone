@@ -1,6 +1,5 @@
 <header>
   {% include goc.html %}
-  {% include navigation.html %}
   <section id="mainContent" data-h2-bg-color="b(linear-85[purple][red])" data-h2-margin="b(bottom, xl)">
     <div data-h2-container="b(center, full)" data-h2-padding="b(top, m) b(bottom, xl) l(bottom, xxl)">
       <div data-h2-flex-grid="b(middle, contained, flush, xl)" data-h2-padding="b(top-bottom, xl) l(top, m) l(bottom, l)" data-h2-margin="b(bottom, xl)" data-h2-border="b(white, bottom, solid, s)" data-h2-text-align="b(center) l(left)">
@@ -8,7 +7,7 @@
           {% include title-h1.html title=page.title %}
           <p data-h2-margin="b(bottom, l)">{{ page.hero.subtitle }}</p>
           {% for button in page.hero.buttons %}
-            {% assign linkRoute = site.baseurl | append: button.route %}
+            {% assign linkRoute = root_url | append: button.route %}
             {% include button.html style=button.style margin="data-h2-margin='b(top, s)'" type=button.type label=button.label title=button.title route=linkRoute %}
           {% endfor %}
         </div>
@@ -17,7 +16,7 @@
             aria-hidden="true"
             data-h2-display="b(none) l(block)"
             style="margin: 0 auto; width: 25vw;"
-            src="{{ site.asset_url }}/img/ui-report-flourish.png" alt="A graphic containing a lightbulb inside of a thunder cloud surrounded by a starburst design.">
+            src="{{ assets_url }}/img/ui-report-flourish.png" alt="A graphic containing a lightbulb inside of a thunder cloud surrounded by a starburst design.">
         </div>
       </div>
       <div data-h2-text-align="b(center) l(left)">

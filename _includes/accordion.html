@@ -47,7 +47,7 @@
       {% assign posts = site.posts | where: "lang", page.lang | sort: lang-ref %}
       {% assign sectionItems = posts | where: "section", include.section %}
       {% for post in sectionItems %}
-        <p><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></p>
+        <p><a href="{{ post.url | prepend: root_url }}">{{ post.title }}</a></p>
       {% endfor %}
     {% elsif include.category %}
       <hr data-h2-margin="b(top, none) b(bottom, m)">
@@ -55,7 +55,7 @@
       {% for post in posts %}
         {% for postCategory in post.categories %}
           {% if postCategory == include.category %}
-            <p><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></p>
+            <p><a href="{{ post.url | prepend: root_url }}">{{ post.title }}</a></p>
           {% endif %}
         {% endfor %}
       {% endfor %}

@@ -2,6 +2,7 @@
 layout: boilerplate
 key: switch
 ---
+{% include relative-root.html %}
 <header>
 {% include goc.html %}
 </header>
@@ -10,7 +11,7 @@ key: switch
   data-h2-overflow="b(all, hidden)">
     <div
       data-h2-position="b(absolute)"
-      style="height: 110%;width: 110%;filter: blur(8px); background-image: url('{{ '/img/ui-home-placeholder.jpg' | prepend: site.asset_url }}'); background-position: center;background-size: cover;position: absolute;top: -5%;left: -5%;" ></div>
+      style="height: 110%;width: 110%;filter: blur(8px); background-image: url('{{ '/img/ui-home-placeholder.jpg' | prepend: assets_url }}'); background-position: center;background-size: cover;position: absolute;top: -5%;left: -5%;" ></div>
     <section data-h2-padding="b(top-bottom, l) m(top-bottom, xxl)" data-h2-position="b(relative)">
       <div
         data-h2-bg-color="b(white)"
@@ -19,13 +20,12 @@ key: switch
         data-h2-padding="b(top-bottom, l) b(right-left, m) m(top-bottom, xxl)"
         data-h2-container="b(center, s)"
         data-h2-text-align="b(center)">
-        <h1 data-h2-font-weight="b(200)" data-h2-font-size="b(h2)" data-h2-padding="b(bottom, m) m(bottom, xl)">Welcome to GC Digital Talent<br>Bienvenue chez le Talents numériques du GC</h1>
-        {% assign enLink = '/en/talent-cloud/' | prepend: site.baseurl %}
+        <h1 data-h2-font-weight="b(200)" data-h2-font-size="b(h2)" data-h2-padding="b(bottom, m) m(bottom, xl)">{{ site.data.translations.reportTitle.en }}<br>{{ site.data.translations.reportTitle.fr }}</h1>
+        {% assign enLink = '/en/talent-cloud/report/index.html' | prepend: root_url %}
         {% include button.html type="link" style="secondary" route=enLink label="English" %}
-        {% assign frLink = '/fr/talent-cloud/' | prepend: site.baseurl %}
+        {% assign frLink = '/fr/talent-cloud/report/index.html' | prepend: root_url %}
         {% include button.html type="link" style="secondary" route=frLink label="Français" %}
       </div>
     </section>
   </div>
 </main>
-{% include footer.html %}
