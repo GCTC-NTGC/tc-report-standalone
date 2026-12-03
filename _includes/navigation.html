@@ -1,6 +1,4 @@
 {% assign navigationItems = site.data.translations.navigation[page.lang] %}
-{% assign currentPagePath = page.url | append: "index.html" %}
-{% if navigationItems[0].route != currentPagePath %}
 <div
   data-h2-container="b(center, full)"
     data-h2-padding="b(top-bottom, m)"
@@ -24,4 +22,3 @@
       </ul>
     </nav>
 </div>
-{% endif %}

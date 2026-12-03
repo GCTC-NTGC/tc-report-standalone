@@ -6,28 +6,16 @@ skipLink:
   fr: Passer au contenu principal
 navigation:
   en:
-    - label: "&lt; Return to Talent Cloud"
-      route: /en/talent-cloud/index.html
+    - label: "&lt; Return to the report"
+      route: /en/talent-cloud/report/index.html
   fr:
-    - label: "&lt; Retour à Nuage de talents"
-      route: /fr/talent-cloud/index.html
+    - label: "&lt; Retour au rapport"
+      route: /fr/talent-cloud/report/index.html
 breadcrumbs:
-  home:
+  report:
     title:
-      en: Return to the homepage.
-      fr: Retour à la page d'accueil.
-  talentCloud:
-    title:
-      en: Return to the Talent Cloud page.
-      fr: Retournez à la page de Nuage de talents.
-    report:
-      title:
-        en: Return to the Talent Cloud results report.
-        fr: Retournez au rapport des résultats de Nuage de talents.
-talentCloud:
-  title:
-    en: Talent Cloud
-    fr: Nuage de talents
+      en: Return to the Talent Cloud results report.
+      fr: Retournez au rapport des résultats de Nuage de talents.
 reportTitle:
   en: Talent Cloud Results Report
   fr: Rapport sur les résultats de Nuage de talents
