@@ -1,33 +1,21 @@
 site-title:
-  en: GC Digital Talent
-  fr: Talents numériques du GC
+  en: Talent Cloud
+  fr: Nuage de talents
 skipLink:
   en: Skip to Main Content
   fr: Passer au contenu principal
 navigation:
   en:
-    - label: "&lt; Return to GC Digital Talent"
-      route: /en/
+    - label: "&lt; Return to the report"
+      route: /en/talent-cloud/report/index.html
   fr:
-    - label: "&lt; Retour à Talents numériques du GC"
-      route: /fr/
+    - label: "&lt; Retour au rapport"
+      route: /fr/talent-cloud/report/index.html
 breadcrumbs:
-  home:
+  report:
     title:
-      en: Return to the homepage.
-      fr: Retour à la page d'accueil.
-  talentCloud:
-    title:
-      en: Return to the Talent Cloud page.
-      fr: Retournez à la page de Nuage de talents.
-    report:
-      title:
-        en: Return to the Talent Cloud results report.
-        fr: Retournez au rapport des résultats de Nuage de talents.
-talentCloud:
-  title:
-    en: Talent Cloud
-    fr: Nuage de talents
+      en: Return to the Talent Cloud results report.
+      fr: Retournez au rapport des résultats de Nuage de talents.
 reportTitle:
   en: Talent Cloud Results Report
   fr: Rapport sur les résultats de Nuage de talents
@@ -208,49 +196,6 @@ articleContinueAlt:
 processLabel:
   en: "Process Interventions:"
   fr: "Interventions liées au processus :"
-footer:
-  en:
-    - route: support
-      label: Contact Us
-    - route: terms-and-conditions
-      title: View our terms and conditions.
-      label: Terms & Conditions
-    - route: privacy-notice
-      title: View our privacy policy.
-      label: Privacy Policy
-    - route: https://www.canada.ca/en.html
-      type: absolute
-      title: Visit Canada.ca.
-      label: Canada.ca
-  fr:
-    - route: support
-      label: Contactez-nous
-    - route: terms-and-conditions
-      title: Voir nos avis.
-      label: Avis
-    - route: privacy-notice
-      title: Voir notre politique de confidentialité.
-      label: Confidentialité
-    - route: https://www.canada.ca/fr.html
-      type: absolute
-      title: Visiter Canada.ca.
-      label: Canada.ca
 coming:
   en: Coming soon!
   fr: Bientôt disponible !
-footerLogo:
-  en:
-    route: https://www.canada.ca/en.html
-    title: Visit Canada.ca.
-    alt: Canada's Logo.
-  fr:
-    route: https://www.canada.ca/fr.html
-    title: Visiter Canada.ca.
-    alt: Symbole du gouvernement du Canada.
-footerDate:
-  en:
-    dateLabel: Date Modified
-    date: July 07, 2021
-  fr:
-    dateLabel: Date de modification
-    date: July 07, 2021

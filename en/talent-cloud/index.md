@@ -22,7 +22,7 @@ section2:
     type: link
     label: Read It Here
     title: Read the Talent Cloud results report or download it as a file.
-    route: /en/talent-cloud/report/
+    route: /en/talent-cloud/report/index.html
 section3:
   title: About the Experiment
   subtitle: The Talent Cloud experiment explored digital age concepts for modernizing the government’s approach to talent and recruitment. It was a partner funded initiative, built by a multidisciplinary team, and was hosted out of the Digital Change Sector in the Office of the Chief Information Officer. The initiative focused on generating project-based opportunities (term jobs only), primarily (but not exclusively) for digital areas of work.
@@ -65,11 +65,5 @@ section4:
   links:
     report:
       label: Read the Report
-      title:
-    talent:
-      label: Visit GC Digital Talent
-      title:
-    itp:
-      label: Visit the Indigenous Talent Program
       title:
 ---

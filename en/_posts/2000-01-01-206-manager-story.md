@@ -8,7 +8,7 @@ category:
   - hiring
 hero:
   image:
-    src: 2.6-tx-heading.jpg.
+    src: 2.6-tx-heading.jpg
     alt: A photo of an open book sitting on a bed of leaves, surrounded by every day objects like a pair of glasses and a watch.
 blocks:
   - When one hiring manager was asked by her department to use Talent Cloud for a selection process, she wasn’t exactly eager to try a new platform for her hiring needs. “At first I was like, ugh...another one?” That feeling is understandable - selection processes aren’t always easy for managers and can feel daunting. Managers are also often tasked with trying experimental new innovation initiatives, and sometimes they don’t have a lot of free time and energy to be test subjects themselves.

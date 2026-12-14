@@ -62,7 +62,7 @@
             <!-- Graphics -->
             {% if item.size == 100 %}
               <img
-                src="{{ site.asset_url }}/img/{{ item.src }}"
+                src="{{ assets_url }}/img/{{ item.src }}"
                 alt="{{ item.alt }}"
                 style="width: 100%;"
                 data-h2-display="b(block)"
@@ -73,7 +73,7 @@
                 {% endif %}
             {% elsif item.size == 50 %}
               <img
-                src="{{ site.asset_url }}/img/{{ item.src }}"
+                src="{{ assets_url }}/img/{{ item.src }}"
                 alt="{{ item.alt }}"
                 style="width: 50%;"
                 data-h2-display="b(block)"
@@ -85,7 +85,7 @@
                 {% endif %}
             {% elsif item.size == 60 %}
               <img
-                src="{{ site.asset_url }}/img/{{ item.src }}"
+                src="{{ assets_url }}/img/{{ item.src }}"
                 alt="{{ item.alt }}"
                 style="width: 60%;"
                 data-h2-display="b(block)"
@@ -97,7 +97,7 @@
                 {% endif %}
             {% elsif item.size == 80 %}
               <img
-                src="{{ site.asset_url }}/img/{{ item.src }}"
+                src="{{ assets_url }}/img/{{ item.src }}"
                 alt="{{ item.alt }}"
                 style="width: 80%;"
                 data-h2-display="b(block)"
@@ -115,7 +115,7 @@
             {% for i in item.graphics %}
               <div data-h2-flex-item="b(1of1) m(1of2)">
                 <img
-                  src="{{ site.asset_url }}/img/{{ i.src }}"
+                  src="{{ assets_url }}/img/{{ i.src }}"
                   alt="{{ i.alt }}"
                   style="width: 100%;"
                   data-h2-display="b(block)">
@@ -125,7 +125,7 @@
         {% elsif item.type == "standards" %}
           <!-- Digital Standards -->
           {% for standard in item.items %}
-            <p data-h2-margin="b(top, xl) b(bottom, s)" data-h2-font-size="b(h4)" data-h2-font-weight="b(800)" data-h2-font-color="b(red)"><img data-h2-margin="b(right, xs)" style="vertical-align: middle; width: 1.8rem;" src="{{ site.asset_url }}/img/{{ standard.icon }}" aria-hidden="true">{{ standard.name }}</p>
+            <p data-h2-margin="b(top, xl) b(bottom, s)" data-h2-font-size="b(h4)" data-h2-font-weight="b(800)" data-h2-font-color="b(red)"><img data-h2-margin="b(right, xs)" style="vertical-align: middle; width: 1.8rem;" src="{{ assets_url }}/img/{{ standard.icon }}" aria-hidden="true">{{ standard.name }}</p>
             {% for i in standard.context %}
               <p>{{ i }}</p>
             {% endfor %}
@@ -156,7 +156,7 @@
         <!-- Images -->
         <div
           data-h2-margin="b(top, xxl) b(bottom, l) l(top-bottom, xxl)"
-          style="background-image: url('{{ site.asset_url }}/img/{{ item.src }}'); background-position: center; background-size: cover; min-height: 60vh; position: relative;"
+          style="background-image: url('{{ assets_url }}/img/{{ item.src }}'); background-position: center; background-size: cover; min-height: 60vh; position: relative;"
           title="{{ item.alt }}">
           <a
             href="#{{ item.route }}"
@@ -185,7 +185,7 @@
               <div data-h2-flex-item="b(1of1) m(1of2)">
                 <h3 data-h2-text-align="b(center)" data-h2-font-size="b(h5)" data-h2-font-weight="b(800)" data-h2-font-color="b(purple)" data-h2-margin="b(bottom, m)">{{ chunk.name }}</h3>
                 <img
-                  src="{{ site.asset_url }}/img/{{ chunk.graphic.src }}"
+                  src="{{ assets_url }}/img/{{ chunk.graphic.src }}"
                   alt="{{ chunk.graphic.alt }}"
                   style="display: block; height: 40vh; margin: 0 auto; max-width: 100%;"
                   data-h2-margin="b(top-bottom, l)">
@@ -215,7 +215,7 @@
               <div data-h2-flex-item="b(1of1) m(1of2)">
                 <h3 data-h2-text-align="b(center)" data-h2-font-size="b(h5)" data-h2-font-weight="b(800)" data-h2-font-color="b(purple)">{{ road.key }}: {{ road.name }}</h3>
                 <img
-                  src="{{ site.asset_url }}/img/{{ road.graphic.src }}"
+                  src="{{ assets_url }}/img/{{ road.graphic.src }}"
                   alt="{{ road.graphic.alt }}"
                   style="width: 100%;"
                   data-h2-margin="b(top-bottom, l)">
@@ -234,7 +234,7 @@
               <div data-h2-flex-item="b(1of1) m(1of2)">
                 <p data-h2-text-align="b(center)">{{ section.title }}</p>
                 <img
-                  src="{{ site.asset_url }}/img/{{ section.graphic.src }}"
+                  src="{{ assets_url }}/img/{{ section.graphic.src }}"
                   alt="{{ road.graphic.alt }}"
                   style="width: 100%;"
                   data-h2-margin="b(top-bottom, l)">
@@ -252,7 +252,7 @@
         </div>
         <div data-h2-container="b(center, m)" data-h2-margin="b(top-bottom, m)">
           <img
-            src="{{ site.asset_url }}/img/{{ item.src }}"
+            src="{{ assets_url }}/img/{{ item.src }}"
             alt="{{ item.alt }}"
             style="width: 100%;"
             data-h2-display="b(block)"

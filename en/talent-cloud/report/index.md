@@ -10,17 +10,12 @@ hero:
       style: white
       label: Start Reading
       title: Scroll down to the Table of Contents.
-      route: "/en/talent-cloud/report/#jumpin"
+      route: "/en/talent-cloud/report/index.html#jumpin"
     - type: link
       style: white
       label: About Talent Cloud
       title: Learn more about the project and next steps.
-      route: /en/talent-cloud/
-    - type: link
-      style: white
-      label: Download the Report
-      title: Download the whole report to your computer. Just a head's up - the report is very large, so we recommend downloading it over WiFi connections.
-      route: /assets/talent-cloud-report-en.pdf
+      route: /en/talent-cloud/index.html
   subsection:
     title: Jump Right In
     subtitle: This is a long report. The Table of Contents lays out everything in detail. But for those who know what they want, and are hoping to skip ahead, we thought we’d leave our users a quick map on where to find what you’re looking for.

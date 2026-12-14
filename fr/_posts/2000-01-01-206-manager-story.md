@@ -8,7 +8,7 @@ category:
   - hiring
 hero:
   image:
-    src: 2.6-tx-heading.jpg.
+    src: 2.6-tx-heading.jpg
     alt: Une photo d'un livre ouvert posé sur un lit de feuilles, entouré d'objets de tous les jours comme une paire de lunettes et une montre.
 blocks:
   - Lorsqu’une gestionnaire d’embauche a été invitée par son ministère à utiliser le Nuage de talents pour un processus de sélection, elle n’avait pas vraiment envie d’essayer une nouvelle plateforme pour ses besoins d’embauche. « Au début, je me disais... encore une autre? » Ce sentiment est compréhensible – les processus de sélection ne sont pas toujours faciles pour les gestionnaires et peuvent être intimidants. Les gestionnaires sont aussi souvent chargés d’essayer de nouvelles initiatives d’innovation expérimentales, et parfois, ils n’ont pas beaucoup de temps libre et d’énergie pour servir de sujets d’essai.

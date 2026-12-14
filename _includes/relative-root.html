@@ -1,0 +1,22 @@
+{%- comment -%}
+  Sets `root_url` and `assets_url`: relative paths from the current page back to
+  the site root, so the built site works when opened from disk (file://) with no
+  server. Folder depth = number of "/" in page.url minus one, e.g.
+    "/"                              -> 0 -> "."
+    "/en/talent-cloud/"              -> 2 -> "../.."
+    "/en/2000/01/01/article.html"    -> 4 -> "../../../.."
+  Usage: `'/en/talent-cloud/index.html' | prepend: root_url`,
+         `'/img/foo.svg' | prepend: assets_url`.
+  Gotcha: Liquid `assign` inside an include writes to the outermost scope, so
+  these variables stay visible to the calling layout and every later include.
+  Every layout must include this file, because each layout renders separately.
+{%- endcomment -%}
+{%- assign url_length = page.url | size -%}
+{%- assign url_length_without_slashes = page.url | remove: "/" | size -%}
+{%- assign folder_depth = url_length | minus: url_length_without_slashes | minus: 1 -%}
+{%- if folder_depth > 0 -%}
+  {%- capture root_url -%}{%- for level in (1..folder_depth) -%}{%- unless forloop.first -%}/{%- endunless -%}..{%- endfor -%}{%- endcapture -%}
+{%- else -%}
+  {%- assign root_url = "." -%}
+{%- endif -%}
+{%- assign assets_url = root_url | append: "/assets" -%}
